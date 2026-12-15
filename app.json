@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "General Knowledge Quiz",
+    "slug": "general-knowledge-quiz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F6F5F1"
+      }
+    }
+  }
+}
