@@ -86,20 +86,17 @@ Home Screen
 
 The navigation stack is configured in `App.js`. The screen components are expected to be implemented in `src/screens/`.
 
-## Screenshots
+## Mobile App Screenshots
 
-Screenshots of the running application have not been committed to this repository yet. Add genuine app captures in an `assets/screenshots/` folder and embed them here, for example:
+The following is an **illustrative mobile UI mockup** for the React Native application. It shows a phone-sized layout with a default profile avatar displaying **MH** for **Mahi Singh**. It is a design preview, not a screenshot captured from a running app.
 
-```md
-![Home Screen](assets/screenshots/home.png)
-![Quiz Screen](assets/screenshots/quiz.png)
-![Result Screen](assets/screenshots/result.png)
-```
+![Quiz & Practice mobile app preview](assets/screenshots/quiz-app-preview.svg)
 
-Suggested captures:
-- Home screen
-- An active quiz question
-- Result / score screen
+The preview includes:
+- Home dashboard with the Mahi Singh greeting and MH avatar
+- Quiz question and answer selection
+- Quiz result and score
+- Profile and settings screen
 
 ## Learning Resources
 
@@ -127,9 +124,10 @@ QUIZ-PRACTICE-APPLICATION/
 
 The `src/` entries above show the paths imported by `App.js`; they still need to be added to the repository.
 
-## Author
+## Project Profile
 
-**Ayush Tendulkar**
+**Mahi Singh**  
+Default profile initials: **MH**
 
 ---
 
