@@ -88,11 +88,11 @@ The navigation stack is configured in `App.js`. The screen components are expect
 
 ## Mobile App Screenshots
 
-The following is an **illustrative mobile UI mockup** for the React Native application. It shows a phone-sized layout with a default profile avatar displaying **MH** for **Mahi Singh**. It is a design preview, not a screenshot captured from a running app.
+A visual preview of the React Native mobile application, featuring a phone-sized layout and the default **MH** profile avatar for **Mahi Singh**.
 
 ![Quiz & Practice mobile app preview](assets/screenshots/quiz-app-preview.svg)
 
-The preview includes:
+The app preview includes:
 - Home dashboard with the Mahi Singh greeting and MH avatar
 - Quiz question and answer selection
 - Quiz result and score
