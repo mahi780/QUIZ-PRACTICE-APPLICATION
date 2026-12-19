@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1040" viewBox="0 0 1400 1040">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b1c"/><stop offset="1" stop-color="#171039"/></linearGradient>
+ <linearGradient id="purple" x2="1" y2="1"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#5b21b6"/></linearGradient>
+ <linearGradient id="cyan" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+ </defs>
+ <rect width="1400" height="1040" rx="28" fill="url(#bg)"/>
+ <circle cx="1270" cy="70" r="170" fill="#6d28d9" opacity=".14"/><circle cx="60" cy="930" r="190" fill="#7c3aed" opacity=".1"/>
+ <text x="70" y="95" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">LEARN • PRACTICE • IMPROVE</text>
+ <text x="70" y="165" fill="#fff" font-family="Arial,sans-serif" font-size="58" font-weight="700">Quiz &amp; Practice Application</text>
+ <text x="72" y="207" fill="#b9b4d1" font-family="Arial,sans-serif" font-size="23">Conceptual UI preview • React Native + Expo</text>
+ <rect x="70" y="242" width="1260" height="2" fill="#7c3aed" opacity=".6"/>
+ <g font-family="Arial,sans-serif">
+ <text x="70" y="292" fill="#fff" font-size="26" font-weight="700">HOME</text>
+ <text x="405" y="292" fill="#fff" font-size="26" font-weight="700">QUIZ</text>
+ <text x="740" y="292" fill="#fff" font-size="26" font-weight="700">RESULT</text>
+ <text x="1075" y="292" fill="#fff" font-size="26" font-weight="700">PROGRESS</text>
+ </g>
+ <!-- phone 1 -->
+ <g transform="translate(60 320)">
+ <rect width="300" height="570" rx="30" fill="#11132d" stroke="#8b5cf6" stroke-width="2"/>
+ <rect x="105" y="12" width="90" height="7" rx="4" fill="#454064"/>
+ <text x="24" y="55" fill="#fff" font-family="Arial" font-size="15">9:41</text>
+ <circle cx="150" cy="150" r="57" fill="#31205c"/><text x="150" y="174" text-anchor="middle" fill="#c4b5fd" font-size="62">✦</text>
+ <text x="150" y="250" text-anchor="middle" fill="#fff" font-family="Arial" font-size="27" font-weight="700">Quiz &amp; Practice</text>
+ <text x="150" y="280" text-anchor="middle" fill="#b9b4d1" font-family="Arial" font-size="16">Test • Learn • Grow</text>
+ <rect x="28" y="320" width="244" height="55" rx="15" fill="url(#purple)"/><text x="150" y="354" text-anchor="middle" fill="#fff" font-family="Arial" font-size="18" font-weight="700">Start Quiz  ›</text>
+ <rect x="22" y="400" width="256" height="52" rx="13" fill="#202044"/><text x="42" y="432" fill="#fff" font-family="Arial" font-size="16">▥  My Progress</text>
+ <rect x="22" y="464" width="256" height="52" rx="13" fill="#202044"/><text x="42" y="496" fill="#fff" font-family="Arial" font-size="16">▦  Categories</text>
+ <text x="150" y="548" text-anchor="middle" fill="#a78bfa" font-family="Arial" font-size="14">Home     Progress     Settings</text>
+ </g>
+ <!-- phone 2 -->
+ <g transform="translate(395 320)">
+ <rect width="300" height="570" rx="30" fill="#11132d" stroke="#8b5cf6" stroke-width="2"/>
+ <rect x="105" y="12" width="90" height="7" rx="4" fill="#454064"/>
+ <text x="24" y="55" fill="#fff" font-family="Arial" font-size="15">9:41</text>
+ <text x="150" y="105" text-anchor="middle" fill="#fff" font-family="Arial" font-size="21" font-weight="700">General Knowledge</text>
+ <rect x="25" y="130" width="250" height="9" rx="5" fill="#29264b"/><rect x="25" y="130" width="80" height="9" rx="5" fill="#a855f7"/>
+ <text x="270" y="166" text-anchor="end" fill="#b9b4d1" font-family="Arial" font-size="14">Question 2 of 10</text>
+ <rect x="20" y="190" width="260" height="135" rx="18" fill="#1d1b3e" stroke="#3b2c69"/>
+ <text x="150" y="242" text-anchor="middle" fill="#fff" font-family="Arial" font-size="18">Which planet is known</text><text x="150" y="270" text-anchor="middle" fill="#fff" font-family="Arial" font-size="18">as the Red Planet?</text>
+ <g font-family="Arial" font-size="17"><rect x="24" y="350" width="252" height="45" rx="14" fill="#201d42"/><text x="48" y="379" fill="#fff">Earth</text><rect x="24" y="405" width="252" height="45" rx="14" fill="url(#purple)"/><text x="48" y="434" fill="#fff">Mars   ✓</text><rect x="24" y="460" width="252" height="45" rx="14" fill="#201d42"/><text x="48" y="489" fill="#fff">Jupiter</text></g>
+ <rect x="24" y="520" width="252" height="40" rx="12" fill="url(#purple)"/><text x="150" y="546" text-anchor="middle" fill="#fff" font-family="Arial" font-size="17" font-weight="700">Next  →</text>
+ </g>
+ <!-- phone 3 -->
+ <g transform="translate(730 320)">
+ <rect width="300" height="570" rx="30" fill="#11132d" stroke="#8b5cf6" stroke-width="2"/>
+ <rect x="105" y="12" width="90" height="7" rx="4" fill="#454064"/>
+ <text x="24" y="55" fill="#fff" font-family="Arial" font-size="15">9:41</text>
+ <text x="150" y="170" text-anchor="middle" fill="#fbbf24" font-size="88">🏆</text>
+ <text x="150" y="255" text-anchor="middle" fill="#fff" font-family="Arial" font-size="30" font-weight="700">Great Job!</text>
+ <text x="150" y="290" text-anchor="middle" fill="#b9b4d1" font-family="Arial" font-size="17">Your score</text>
+ <text x="150" y="355" text-anchor="middle" fill="#fff" font-family="Arial" font-size="48" font-weight="700">8 / 10</text>
+ <rect x="22" y="390" width="120" height="72" rx="14" fill="#211e46"/><text x="82" y="421" text-anchor="middle" fill="#fbbf24" font-size="24">★ 80%</text><text x="82" y="445" text-anchor="middle" fill="#c4b5fd" font-family="Arial" font-size="13">Accuracy</text>
+ <rect x="158" y="390" width="120" height="72" rx="14" fill="#211e46"/><text x="218" y="421" text-anchor="middle" fill="#a78bfa" font-size="23">◷ 01:24</text><text x="218" y="445" text-anchor="middle" fill="#c4b5fd" font-family="Arial" font-size="13">Time Taken</text>
+ <rect x="22" y="485" width="256" height="48" rx="13" fill="url(#purple)"/><text x="150" y="515" text-anchor="middle" fill="#fff" font-family="Arial" font-size="17">Try Again</text>
+ </g>
+ <!-- phone 4 -->
+ <g transform="translate(1065 320)">
+ <rect width="275" height="570" rx="30" fill="#11132d" stroke="#8b5cf6" stroke-width="2"/>
+ <rect x="94" y="12" width="88" height="7" rx="4" fill="#454064"/>
+ <text x="22" y="55" fill="#fff" font-family="Arial" font-size="15">9:41</text>
+ <text x="137" y="110" text-anchor="middle" fill="#fff" font-family="Arial" font-size="23" font-weight="700">My Progress</text>
+ <circle cx="137" cy="235" r="76" fill="none" stroke="#29264b" stroke-width="18"/><circle cx="137" cy="235" r="76" fill="none" stroke="url(#cyan)" stroke-width="18" stroke-dasharray="358 478" transform="rotate(-90 137 235)"/>
+ <text x="137" y="247" text-anchor="middle" fill="#fff" font-family="Arial" font-size="34" font-weight="700">75%</text>
+ <text x="137" y="345" text-anchor="middle" fill="#b9b4d1" font-family="Arial" font-size="16">Overall Score</text>
+ <rect x="18" y="375" width="239" height="70" rx="14" fill="#211e46"/>
+ <text x="137" y="405" text-anchor="middle" fill="#fff" font-family="Arial" font-size="23">12 Quizzes  •  9 Correct</text><text x="137" y="428" text-anchor="middle" fill="#a78bfa" font-family="Arial" font-size="14">Practice overview</text>
+ <text x="25" y="490" fill="#fff" font-family="Arial" font-size="17">Weekly activity</text>
+ <path d="M28 535 L75 510 L120 525 L165 490 L210 505 L248 470" fill="none" stroke="#a78bfa" stroke-width="4"/>
+ <path d="M28 535 L75 510 L120 525 L165 490 L210 505 L248 470 L248 550 L28 550Z" fill="#8b5cf6" opacity=".12"/>
+ </g>
+ <rect x="70" y="925" width="1260" height="1" fill="#55408b"/>
+ <text x="70" y="975" fill="#a78bfa" font-family="Arial" font-size="19" letter-spacing="2">PROJECT CREATOR</text>
+ <text x="70" y="1010" fill="#fff" font-family="Arial" font-size="28" font-weight="700">Mahi Singh</text>
+ <text x="1330" y="975" text-anchor="end" fill="#c4b5fd" font-family="Arial" font-size="16">ILLUSTRATIVE MOCKUP — NOT CAPTURED FROM A RUNNING BUILD</text>
+</svg>
